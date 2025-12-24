@@ -1,0 +1,42 @@
+
+# AI-Driven Fraud Detection Backend
+
+Production-style Django + AI backend for real-time fraud detection with async processing.
+
+## Key Enhancements
+- Async fraud scoring using Celery + Redis
+- Improved ML pipeline (training + inference separation)
+- Dockerized setup
+- Monitoring-ready logging
+- Scalable architecture
+
+## Tech Stack
+- Django, Django REST Framework
+- Celery, Redis
+- Scikit-learn (Isolation Forest)
+- Docker, Docker Compose
+- PostgreSQL (optional)
+
+## Architecture
+API → Celery Task → ML Model → Fraud Score → Alerts
+
+## Run Locally (Docker)
+```bash
+docker-compose up --build
+```
+
+## API
+POST `/api/transactions/`
+```json
+{
+  "user_id": 11,
+  "amount": 9500,
+  "location": "SG",
+  "device": "ios"
+}
+```
+
+#Impacts-
+- Designed async fraud scoring pipeline
+- Implemented anomaly detection models
+- Built scalable fintech backend architecture
