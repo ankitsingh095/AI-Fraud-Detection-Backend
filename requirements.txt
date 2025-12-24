@@ -1,0 +1,9 @@
+
+Django==4.2
+djangorestframework
+celery
+redis
+scikit-learn
+numpy
+joblib
+gunicorn
